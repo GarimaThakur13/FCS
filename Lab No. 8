@@ -1,0 +1,38 @@
+TITLE OF THE PROGRAM:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+AIM:
+To practise file management, navigation, viewing and help commands in the Linux terminal.
+OBJECTIVE:
+To gain confidence in using the command line to organise files and to find help for any command.
+Learning Outcomes
+By the end of this lab, students will be able to:
+●	Navigate directories using pwd, cd and ls.
+●	Copy, move, rename and delete files with cp, mv and rm.
+●	View file contents using cat, head, tail and wc.
+●	Search text with grep.
+●	Obtain help using man, --help, whatis and whereis.
+Procedure:
+cd cmdlab
+ls -l
+mkdir reports
+cp notes.txt reports/notes_copy.txt
+mv notes.txt main_notes.txt
+ls -R
+cat main_notes.txt
+head -n 2 main_notes.txt
+tail -n 1 main_notes.txt
+wc main_notes.txt
+grep -n "Ubuntu" main_notes.txt
+rm reports/notes_copy.txt
+ls --help
+man cp
+whatis ls
+whereis ls
+
+OUTPUT:
+ 
+ 
+ 
+ 
+RESULT:
+File management, navigation, viewing and help commands were executed successfully.
