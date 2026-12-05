@@ -1,0 +1,38 @@
+TITLE OF THE PROGRAM:
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+AIM:
+To create a GitHub repository and synchronise it with a local repository using clone, push and pull.
+OBJECTIVE:
+To understand remote repositories and the workflow of sharing code through GitHub.
+Learning Outcomes
+By the end of this lab, students will be able to:
+●	Create a repository on GitHub.
+●	Clone a remote repository to the local machine.
+●	Connect a local repository to a remote using git remote.
+●	Upload changes with git push and download changes with git pull.
+Procedure:
+●	Sign in at https://github.com, click New repository, enter a name (for example myproj), choose Public and click Create repository.
+●	Copy the repository URL shown by GitHub (HTTPS or SSH).
+●	Run the commands below in the terminal. Use your GitHub username and a Personal Access Token when asked for a password.
+git clone https://github.com/<username>/myproj.git
+cd myproj
+echo "# My Project" > README.md
+git add README.md
+git commit -m "Add README"
+git branch -M main
+git remote -v
+git push -u origin main
+echo "More work" >> README.md
+git commit -am "Update README"
+git push
+git pull
+git log --oneline
+
+OUTPUT:
+ 
+
+ 
+
+ 
+RESULT:
+A remote repository was created and local and remote repositories were synchronised using Git commands.
