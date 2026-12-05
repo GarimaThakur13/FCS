@@ -1,0 +1,41 @@
+TITLE OF THE PROGRAM:
+Execute the basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+AIM:
+To execute basic Linux commands that display user, system and session information and to learn how to get help from the system.
+OBJECTIVE:
+To understand how to identify the current user, host and kernel, check system uptime and memory, switch users with privilege, and obtain documentation directly from the terminal.
+Learning Outcomes
+By the end of this lab, students will be able to:
+●	Identify the logged-in user and session details using whoami, id, who and tty.
+●	Display system information using uname, hostname, uptime, date, cal and free.
+●	Switch users and gain administrative rights using su and sudo.
+●	Use man, help and history to get documentation and recall earlier commands.
+●	Use clear and reboot to manage the terminal and restart the system.
+Procedure:
+1. whoami / id / who
+whoami prints the effective user name. id shows the user ID, group ID and group memberships. who lists users currently logged in.
+ 
+2. uname / hostname / tty
+uname prints system information (-s kernel name, -r kernel release, -m machine, -a all). hostname shows the machine name. tty prints the terminal device name.
+ 
+3. date / cal
+date shows the current date and time (+%d-%m-%Y gives a custom format). cal prints a calendar (cal -3 shows previous, current and next month).
+ 
+4. uptime / free
+uptime shows how long the system has been running and the load average. free displays memory usage (-h human readable, -m in MB, -t totals).
+ 
+5. su / sudo
+su (switch user) starts a shell as another user; su - loads that user's full environment. sudo runs a single command with administrator (root) privileges after asking for the user's own password.
+ 
+6. man / help / history
+man shows the manual page of an external command, help describes shell built-ins, and history lists previously executed commands (!N re-runs command number N).
+ 
+    
+7. clear / reboot
+clear wipes the terminal screen (Ctrl+L does the same). reboot restarts the system and normally needs administrator rights.
+clear
+sudo reboot
+sudo shutdown -h now
+
+RESULT:
+Basic and user status commands were executed and their outputs were verified.
