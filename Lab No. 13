@@ -1,0 +1,39 @@
+TITLE OF THE PROGRAM:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat and free.
+AIM:
+To monitor system performance using the Linux commands top, htop, vmstat, iostat and free.
+OBJECTIVE:
+To learn how to observe CPU, memory, disk and process activity and to interpret the output.
+Learning Outcomes
+By the end of this lab, students will be able to:
+●	Monitor running processes and CPU usage using top and htop.
+●	Check memory and swap usage using free.
+●	Observe virtual memory, CPU and I/O statistics using vmstat.
+●	Analyse disk activity using iostat.
+●	Interpret the output to identify performance bottlenecks.
+Theory:
+top displays a real-time list of running processes with CPU and memory usage, load average and task counts. htop is an interactive and colour-coded alternative to top. free shows total, used and free physical memory and swap. vmstat reports statistics about processes, memory, swap, I/O and CPU activity. iostat reports CPU statistics and input/output statistics for disks.
+References: https://linuxcommandlibrary.com/man/top and https://man7.org/linux/man-pages/man1/vmstat
+Procedure:
+●	Open a terminal on the Linux system. Install the tools if required:
+sudo apt install htop sysstat -y
+●	Monitor processes and CPU usage (press q to quit):
+top
+htop
+●	Check memory and swap usage:
+free -h
+●	View virtual memory, CPU and I/O statistics every 2 seconds, 5 times:
+vmstat 2 5
+●	View disk and CPU statistics:
+iostat
+iostat -x 2 3
+●	Generate some load and observe the change in the output:
+yes > /dev/null &
+top
+kill %1
+●	Note the load average, %CPU, memory used and disk utilisation, and write your observations.
+
+OUTPUT:
+
+RESULT:
+System performance was analysed by monitoring CPU, memory, disk activity and processes using top, htop, vmstat, iostat and free.
